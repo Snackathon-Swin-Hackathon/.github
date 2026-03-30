@@ -1,4 +1,6 @@
-# FinAdvisor AI
+# FinAdvisor AI - Snackathon Team Organization
+
+![FinAdvisor AI Logo](assets/logo.png)
 
 Welcome to the central organization repository for **FinAdvisor AI**, developed for the Swin Hackathon 2026. 
 
