@@ -8,6 +8,8 @@ Our mission is to empower Small and Medium Enterprises (SMEs) with intelligent, 
 
 This README provides a high-level overview of our organizational structure and serves as a navigation guide to our foundational repositories.
 
+Watch our product demonstration here: https://youtu.be/QMLR-y0EsoQ
+
 ## Organization Repositories
 
 ### 1. FinAdvisor AI
